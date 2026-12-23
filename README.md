@@ -28,7 +28,7 @@ $$I_{\text{out}} = I_{\text{in}}^\gamma$$
 ## Installation
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/opencv-saliency-chiaroscuro.git](https://github.com/YOUR_USERNAME/opencv-saliency-chiaroscuro.git)
+git clone [https://github.com/Majdalkhatib-eng/opencv-saliency-chiaroscuro.git](https://github.com/Majdalkhatib-eng/opencv-saliency-chiaroscuro.git)
 cd opencv-saliency-chiaroscuro
 pip install -r requirements.txt
 ```
